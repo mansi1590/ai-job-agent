@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Software Engineer",
+    "company": "Example Corp",
+    "location": "Remote",
+    "description": "Build Python backend services and APIs with FastAPI and cloud platforms.",
+    "skills": ["Python", "FastAPI", "APIs", "AWS"]
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Insight Labs",
+    "location": "Hybrid",
+    "description": "Analyze datasets, create dashboards, and support business reporting.",
+    "skills": ["SQL", "Excel", "Tableau", "Analytics"]
+  }
+]

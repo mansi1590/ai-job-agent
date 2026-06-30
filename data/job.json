@@ -1,0 +1,7 @@
+{
+  "title": "Software Engineer",
+  "company": "Example Corp",
+  "location": "Remote",
+  "description": "Build Python backend services and APIs with FastAPI and cloud platforms.",
+  "skills": ["Python", "FastAPI", "APIs", "AWS"]
+}

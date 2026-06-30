@@ -1,0 +1,10 @@
+Dear Hiring Manager,
+
+I am excited to apply for the Software Engineer position at Example Corp. My background and experience align well with the role, especially in Python, FastAPI, APIs, AWS. I would welcome the opportunity to discuss how I can contribute to your team and support your goals.
+
+My resume highlights a strong record of solving problems, learning quickly, and working effectively with stakeholders. I am especially interested in this opportunity because it combines meaningful technical work with the chance to create measurable impact.
+
+Thank you for your time and consideration. I look forward to the possibility of speaking with you further.
+
+Sincerely,
+Your Name
